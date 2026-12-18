@@ -7,8 +7,8 @@
   "scripts": { "validate": "node validate.ts" },
   "dependencies": {
     "dpp4": "npm:@dashevo/wasm-dpp@4.1.1",
-    "dpp5": "npm:@dashevo/wasm-dpp@5.0.0-rc.8",
+    "dpp5": "npm:@dashevo/wasm-dpp@5.1.1",
     "evo4": "npm:@dashevo/evo-sdk@4.1.1",
-    "evo5": "npm:@dashevo/evo-sdk@5.0.0-rc.8"
+    "evo5": "npm:@dashevo/evo-sdk@5.1.1"
   }
 }

@@ -19,7 +19,7 @@
     "@cairn/dapi": "*",
     "@cairn/shares": "*",
     "@cairn/verify": "*",
-    "@dashevo/evo-sdk": "5.0.0-rc.8",
+    "@dashevo/evo-sdk": "5.1.1",
     "@fontsource-variable/bricolage-grotesque": "^5.2.0",
     "@fontsource/ibm-plex-mono": "^5.2.0",
     "@fontsource/ibm-plex-sans": "^5.2.0",
