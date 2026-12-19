@@ -6,7 +6,7 @@
 // checks (indexed string maxLength <= 63, indexed byteArray <= 255, meta-schema, keyword allow-list ...):
 //  A. @dashevo/wasm-dpp (the DPP build WITH validation): dataContract.create, createFromObject(skipValidation: false) and a create
 //     transition round trip through stateTransition.createFromBuffer(skipValidation: false); 4.1.1 @ PV13 (what mainnet runs) and
-//     5.0.0-rc.8 @ PV13 and PV14.
+//     5.1.1 @ PV13 and PV14.
 //  B. @dashevo/evo-sdk (what the app ships): DataContract with fullValidation, toBytes/fromBytes and a create transition.
 // Negative controls prove engine A enforces the rules. Exit code != 0 on any failure.
 import { readFileSync } from 'node:fs';
@@ -74,8 +74,8 @@ await evo5.ensureInitialized();
 const loader = (m: any): (() => Promise<any>) => (typeof m === 'function' ? m : m.default);
 const dpp4 = await loader(dpp4Module)();
 const dpp5 = await loader(dpp5Module)();
-const dppEngines = [dppEngine('wasm-dpp 4.1.1 @PV13', dpp4, 13), dppEngine('wasm-dpp 5.0.0-rc.8 @PV13', dpp5, 13), dppEngine('wasm-dpp 5.0.0-rc.8 @PV14', dpp5, 14)];
-const evoEngines = [evoEngine('evo-sdk 4.1.1 @PV13', evo4, 13), evoEngine('evo-sdk 5.0.0-rc.8 @PV13', evo5, 13), evoEngine('evo-sdk 5.0.0-rc.8 @PV14', evo5, 14)];
+const dppEngines = [dppEngine('wasm-dpp 4.1.1 @PV13', dpp4, 13), dppEngine('wasm-dpp 5.1.1 @PV13', dpp5, 13), dppEngine('wasm-dpp 5.1.1 @PV14', dpp5, 14)];
+const evoEngines = [evoEngine('evo-sdk 4.1.1 @PV13', evo4, 13), evoEngine('evo-sdk 5.1.1 @PV13', evo5, 13), evoEngine('evo-sdk 5.1.1 @PV14', evo5, 14)];
 
 let failures = 0;
 console.log('cairn.json:');
